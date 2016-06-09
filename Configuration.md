@@ -9,3 +9,13 @@ The location of the blog on the internet.
 ## location
 The location of the html file you are writing the HTML to.
 *Remember:* this is loaded as a python module, so the `os` module can be your best friend!
+
+## rss_location
+The location of the xml file you are writing the RSS to.
+*Remember:* this is loaded as a python module, so the `os` module can be your best friend!
+
+## css_location
+The location of the CSS file your stylesheet is in (on the internet).
+
+## desc
+The description of your blog, used in the RSS.
