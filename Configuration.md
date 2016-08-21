@@ -19,3 +19,8 @@ The location of the CSS file your stylesheet is in (on the internet).
 
 ## desc
 The description of your blog, used in the RSS.
+
+## tweetlink_do
+Whether you want tweetlinks or not.
+
+(rest of tweetlink vars are pretty obvious)
