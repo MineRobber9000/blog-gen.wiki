@@ -14,6 +14,9 @@ The location of the html file you are writing the HTML to.
 The location of the xml file you are writing the RSS to.  
 *Remember:* this is loaded as a python module, so the `os` module can be your best friend!
 
+## rss_url
+The location of the RSS feed on the internet.
+
 ## css_location
 The location of the CSS file your stylesheet is in (on the internet).
 
